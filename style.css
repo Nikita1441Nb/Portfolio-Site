@@ -1,0 +1,124 @@
+/* === Основные настройки === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #0d0d0d; /* почти чёрный */
+  color: #e0e0e0;            /* мягкий серый текст */
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* === Заголовок === */
+header {
+  text-align: center;
+  padding: 60px 20px 40px;
+  background: linear-gradient(180deg, #111, #0d0d0d);
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #c0392b; /* красный акцент */
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* === Секции === */
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #c0392b;
+  margin-bottom: 20px;
+  border-left: 4px solid #c0392b;
+  padding-left: 10px;
+}
+
+/* === Навыки === */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background-color: #1a1a1a;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+.skill:hover {
+  border-color: #c0392b;
+  color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* === Проекты === */
+.project-card {
+  background-color: #111;
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: #c0392b;
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* === Контакты === */
+.contact-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  color: #c0392b;
+  text-decoration: none;
+  border: 1px solid #c0392b;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+/* === Подвал === */
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  border-top: 1px solid #222;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+footer span {
+  color: #c0392b;
+}
